@@ -13,7 +13,7 @@ I've been working with **TypeScript**, **Next.js**, **TRPC**, **Shadcn**, **Styl
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 March 2022 - To: 13 December 2026
+From: 24 March 2022 - To: 14 December 2026
 
 Total Time: 4,136 hrs 18 mins
 
