@@ -13,17 +13,17 @@ I've been working with **TypeScript**, **Next.js**, **TRPC**, **Shadcn**, **Styl
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 March 2022 - To: 17 December 2026
+From: 24 March 2022 - To: 18 December 2026
 
-Total Time: 4,151 hrs 56 mins
+Total Time: 4,154 hrs 53 mins
 
-TypeScript                 2,627 hrs 32 mins     >>>>>>>>>>>>>>>>---------   63.28 %
-JavaScript                 605 hrs 8 mins        >>>>---------------------   14.58 %
-JSON                       159 hrs 44 mins       >------------------------   03.85 %
-Bash                       144 hrs 5 mins        >------------------------   03.47 %
+TypeScript                 2,628 hrs 25 mins     >>>>>>>>>>>>>>>>---------   63.26 %
+JavaScript                 605 hrs 8 mins        >>>>---------------------   14.56 %
+JSON                       160 hrs 4 mins        >------------------------   03.85 %
+Bash                       144 hrs 7 mins        >------------------------   03.47 %
 Python                     117 hrs 25 mins       >------------------------   02.83 %
-YAML                       87 hrs 1 min          >------------------------   02.10 %
-Markdown                   75 hrs 20 mins        -------------------------   01.81 %
+YAML                       87 hrs 1 min          >------------------------   02.09 %
+Markdown                   77 hrs 1 min          -------------------------   01.85 %
 ```
 
 <!--END_SECTION:waka-->
